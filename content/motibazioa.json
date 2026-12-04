@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "ebaluazioa": "2. ebaluazioa · Emozioa eta harremana",
+    "zenbakia": "05",
+    "izenburua": "Motibazioa eta emozioak",
+    "galdera": "Badakigu zer egin behar dugun. Zergatik ez dugu beti egiten?",
+    "sarrera": "Gai honetan bi tresna landuko ditugu: motibazioa (zerk pizten, bideratzen eta mantentzen duen jokabide bat) eta emozioa (zerk astintzen gaituen, eta zertarako). Maslow begi kritikoz irakurriko dugu, autodeterminazioaren teoria eta Lazarusen balorazio kognitiboa tresna gisa erabiliko ditugu, eta amaieran Whiplash filma aztertuko dugu binaka: presioak hobetzen ala hausten gaitu?"
+  },
+  "sarreraBlokea": {
+    "etiketa": "Abiapuntua",
+    "aipua": "Motibazioa ez da gogoa: jokabide bat pizten, bideratzen eta mantentzen duen prozesua da.",
+    "egilea": "Gai honen ideia nagusia",
+    "urteak": "",
+    "sarrera": "Bi tresna, galdera bakarra: motibazioa (zerk bultzatzen gaituen) eta emozioa (zerk astintzen gaituen).",
+    "galderak": [
+      "Zergatik uzten dugu hain gogoz hasitako zerbait?",
+      "Sari batek beti laguntzen al du?",
+      "Emozio «negatiboak» ere baliagarriak al dira?",
+      "Urduritasunak hobetzen ala blokeatzen gaitu azterketa batean?"
+    ]
+  },
+  "atalEtikoa": {
+    "etiketa": "Ohar etikoa",
+    "izenburua": "Norbera aztertzen dugu, baina errespetuz",
+    "testua": "Gai honetan gure helburuak, urduritasunak eta emozioak aztertzen ditugu, eta filma batean pertsonaia gogorrak ikusiko ditugu. Hiru arau:",
+    "arauak": [
+      "Jarduera pertsonalak (zure helburuak, zure puntuazioak) pribatuak dira: ez da partekatu behar.",
+      "Ez diagnostikatu pertsonaiak: Andrew eta Fletcher prozesuen bidez aztertzen ditugu, ez etiketen bidez.",
+      "Filmak hizkera gogorra eta irakaslearen tratu txarrak ditu. Norbaitek ez badu ikusi nahi, esan irakasleari: beste lan bat izango du."
+    ]
+  },
+  "saioakIzenburua": "Saioen sekuentzia",
+  "saioakSarrera": "Zortzi saio, hiru fasetan: teoria, filma, eta lana eta proba. Denborak orientagarriak dira (50 minutuko saioa). Nota: binakako lana % 60 eta banakako teoria-proba % 40. Ez dago etxerako lanik.",
+  "faseak": [
+    {
+      "id": 1,
+      "izena": "1. fasea · Teoria",
+      "azalpena": "Motibazioa eta emozioak, apunteekin eta aurkezpenarekin: kasu errealak eta jarduera laburrak (S1–S3)."
+    },
+    {
+      "id": 2,
+      "izena": "2. fasea · Whiplash",
+      "azalpena": "Filma ikusi, begirada-orria eskuan: kontzeptu bakoitzeko eszena bat eta minutua (S4–S5)."
+    },
+    {
+      "id": 3,
+      "izena": "3. fasea · Lana eta proba",
+      "azalpena": "Bost galdera binaka, gelan (S6–S7), eta teoria-proba laburra (S8)."
+    }
+  ],
+  "saioak": [
+    {
+      "zenb": 1,
+      "fasea": 1,
+      "izenburua": "Zerk mugitzen gaitu?",
+      "fenomenoa": "Azterketa hiru egun barru duzu. Badakizu zer egin behar duzun: ikasi. Hala ere, mugikorra hartzen duzu, beste zerbait egiten duzu edo «bihar» esaten duzu.",
+      "galdera": "Badakigu zer egin behar dugun: zergatik ez dugu beti egiten?",
+      "aurkezpena": "Aurkezpena: 1–9. diapositibak",
+      "fitxa": {
+        "izena": "Apunteak: 1.–2. atalak",
+        "lotura": "fitxak/motibazioa-apunteak.html#a1",
+        "pdf": "fitxak/pdf/motibazioa-apunteak.pdf"
+      },
+      "denborak": [
+        {
+          "min": "5",
+          "egitekoa": "Abiapuntua: hasi eta utzi zenuen zerbait (bakarka, pribatua)"
+        },
+        {
+          "min": "5",
+          "egitekoa": "Unitatearen mapa eta Whiplash-en trailerra"
+        },
+        {
+          "min": "10",
+          "egitekoa": "Motibazioa prozesu gisa: aktibazioa, norabidea, iraunkortasuna"
+        },
+        {
+          "min": "12",
+          "egitekoa": "Intrintsekoa ala estrintsekoa: sailkapen-jarduera binaka"
+        },
+        {
+          "min": "10",
+          "egitekoa": "Kasua: Lepper (1973). Iragarpena, emaitza eta gainjustifikazio-efektua"
+        },
+        {
+          "min": "8",
+          "egitekoa": "Bideoa: Dan Pink (zatia), begirada kritikoarekin"
+        }
+      ]
+    },
+    {
+      "zenb": 2,
+      "fasea": 1,
+      "izenburua": "Zein behar dago aktibo orain?",
+      "fenomenoa": "Lo gutxi egin duzun egun batean, ezerk ez zaitu motibatzen. Talde berri batean onartua sentitzen ez zarenean, onarpena bihurtzen da garrantzitsuena.",
+      "galdera": "Zergatik motibatzen gaitu gauza batek gaur, eta bihar ez?",
+      "aurkezpena": "Aurkezpena: 10–18. diapositibak",
+      "fitxa": {
+        "izena": "Apunteak: 3.–8. atalak",
+        "lotura": "fitxak/motibazioa-apunteak.html#a3",
+        "pdf": "fitxak/pdf/motibazioa-apunteak.pdf"
+      },
+      "denborak": [
+        {
+          "min": "8",
+          "egitekoa": "Maslow begi kritikoz: ordena zorrotzik ez, piramiderik ez"
+        },
+        {
+          "min": "8",
+          "egitekoa": "Autodeterminazioa: autonomia, konpetentzia, lotura"
+        },
+        {
+          "min": "6",
+          "egitekoa": "Jarduera pribatua: zure helburu bat, hiru neurgailurekin"
+        },
+        {
+          "min": "8",
+          "egitekoa": "Sinesmenak: autoeraginkortasuna eta kontrol-lokusa"
+        },
+        {
+          "min": "6",
+          "egitekoa": "Eraztun-jaurtiketa: arrakasta-nahia ala porrot-beldurra?"
+        },
+        {
+          "min": "5",
+          "egitekoa": "Fluxua: erronka eta trebezia orekan"
+        },
+        {
+          "min": "9",
+          "egitekoa": "Emozioa: lau osagai eta funtzio egokitzailea (Darwin)"
+        }
+      ]
+    },
+    {
+      "zenb": 3,
+      "fasea": 1,
+      "izenburua": "Egoera bera, bi emozio",
+      "fenomenoa": "Bi ikaskidek azterketa bera dute bihar. Batek ezin du lorik egin; besteak gogoz itxaroten du. Egoera bera da.",
+      "galdera": "Gertaerak sortzen du emozioa, ala guk nola baloratzen dugun?",
+      "aurkezpena": "Aurkezpena: 19–26. diapositibak",
+      "fitxa": {
+        "izena": "Apunteak: 8.–11. atalak",
+        "lotura": "fitxak/motibazioa-apunteak.html#a8",
+        "pdf": "fitxak/pdf/motibazioa-apunteak.pdf"
+      },
+      "denborak": [
+        {
+          "min": "7",
+          "egitekoa": "Ekman eta Inside Out: sei emozio unibertsal?"
+        },
+        {
+          "min": "6",
+          "egitekoa": "Eztabaida irekia: Himba eta Trobriand"
+        },
+        {
+          "min": "7",
+          "egitekoa": "Nola sortzen da emozio bat? Lau teoria"
+        },
+        {
+          "min": "8",
+          "egitekoa": "Lazarus: lehen eta bigarren mailako balorazioa"
+        },
+        {
+          "min": "7",
+          "egitekoa": "Kasua: Jamieson (2010). Urduritasunak lagun dezake?"
+        },
+        {
+          "min": "6",
+          "egitekoa": "Estresa eta errendimendua: Yerkes-Dodson begi kritikoz"
+        },
+        {
+          "min": "5",
+          "egitekoa": "Frustrazioa: erasoa, uztea ala estrategia aldatzea"
+        },
+        {
+          "min": "4",
+          "egitekoa": "Erregulazioa: berrebaluazioa ala zapalketa (Gross)"
+        }
+      ]
+    },
+    {
+      "zenb": 4,
+      "fasea": 2,
+      "izenburua": "Whiplash (I)",
+      "fenomenoa": "Andrew, kontserbatorioko lehen mailako bateria-jotzailea, eta Fletcher, jazz-bandaren zuzendari zorrotza. Filma kontzeptuak eskuan ikusiko dugu.",
+      "galdera": "Zerk mugitzen du Andrew? Eta zerk Fletcher?",
+      "aurkezpena": "Aurkezpena: 27–28. diapositibak",
+      "fitxa": {
+        "izena": "Lana: begirada-orria",
+        "lotura": "fitxak/whiplash-lana.html",
+        "pdf": "fitxak/pdf/whiplash-lana.pdf"
+      },
+      "denborak": [
+        {
+          "min": "3",
+          "egitekoa": "Begirada-orria azaldu: kontzeptu bakoitzeko eszena bat eta minutua"
+        },
+        {
+          "min": "47",
+          "egitekoa": "Filma ikusi (1. zatia)"
+        }
+      ]
+    },
+    {
+      "zenb": 5,
+      "fasea": 2,
+      "izenburua": "Whiplash (II)",
+      "fenomenoa": "Filmaren bigarren zatia. Presioa gora doa: noiz laguntzen dio Andrewri, eta noiz blokeatzen du?",
+      "galdera": "Presioak hobetzen ala hausten gaitu?",
+      "aurkezpena": "Aurkezpena: 28. diapositiba",
+      "fitxa": {
+        "izena": "Lana: begirada-orria",
+        "lotura": "fitxak/whiplash-lana.html",
+        "pdf": "fitxak/pdf/whiplash-lana.pdf"
+      },
+      "denborak": [
+        {
+          "min": "50",
+          "egitekoa": "Filma ikusi (2. zatia), begirada-orria osatuz"
+        }
+      ]
+    },
+    {
+      "zenb": 6,
+      "fasea": 3,
+      "izenburua": "Lana (I): motibazioa eta presioa",
+      "fenomenoa": "Filma ikusita, orain teoria tresna gisa erabiltzeko unea da: eszenak, minutuak eta kontzeptuak.",
+      "galdera": "Zer azaltzen digu teoriak Andrewri buruz, eta zer ez?",
+      "aurkezpena": "Aurkezpena: 29. diapositiba",
+      "fitxa": {
+        "izena": "Lana: bost galdera",
+        "lotura": "fitxak/whiplash-lana.html",
+        "pdf": "fitxak/pdf/whiplash-lana.pdf"
+      },
+      "denborak": [
+        {
+          "min": "10",
+          "egitekoa": "Filmaren amaiera"
+        },
+        {
+          "min": "5",
+          "egitekoa": "Lana azaldu: bost galdera eta ebaluazio-irizpideak"
+        },
+        {
+          "min": "35",
+          "egitekoa": "Lana binaka: 1.–3. galderak"
+        }
+      ]
+    },
+    {
+      "zenb": 7,
+      "fasea": 3,
+      "izenburua": "Lana (II): frustrazioa eta Fletcherren metodoa",
+      "fenomenoa": "Fletcherren ustez, presio muturrekoak sortzen ditu handiak. Psikologiak zer dio?",
+      "galdera": "Bikaintasunak justifikatzen al du edozein metodo?",
+      "aurkezpena": "Aurkezpena: 29. diapositiba",
+      "fitxa": {
+        "izena": "Lana: bost galdera",
+        "lotura": "fitxak/whiplash-lana.html",
+        "pdf": "fitxak/pdf/whiplash-lana.pdf"
+      },
+      "denborak": [
+        {
+          "min": "40",
+          "egitekoa": "Lana binaka: 4.–5. galderak"
+        },
+        {
+          "min": "10",
+          "egitekoa": "Berrikusi: entregatu aurreko zerrenda"
+        }
+      ]
+    },
+    {
+      "zenb": 8,
+      "fasea": 3,
+      "izenburua": "Proba eta itxiera",
+      "fenomenoa": "Hasierako galderara itzuliko gara, teoria eskuan.",
+      "galdera": "Badakigu zer egin behar dugun. Zergatik ez dugu beti egiten?",
+      "aurkezpena": "Aurkezpena: 30–31. diapositibak",
+      "fitxa": {
+        "izena": "Apunteak: «Ulertu al dut?»",
+        "lotura": "fitxak/motibazioa-apunteak.html#ulertu",
+        "pdf": "fitxak/pdf/motibazioa-apunteak.pdf"
+      },
+      "denborak": [
+        {
+          "min": "5",
+          "egitekoa": "Lanaren entrega"
+        },
+        {
+          "min": "20",
+          "egitekoa": "Teoria-proba: hiru galdera irekitik bi"
+        },
+        {
+          "min": "20",
+          "egitekoa": "Galdera irekia: presioak sortzen ditu handiak?"
+        },
+        {
+          "min": "5",
+          "egitekoa": "Itxiera: hasierako galdera, teoria eskuan"
+        }
+      ]
+    }
+  ],
+  "lanabesak": {
+    "etiketa": "Materiala",
+    "izenburua": "Gai honetako materiala",
+    "sarrera": "Apunteak eta Whiplash-en lana. Ireki, inprimatu edo PDF gisa gorde. Aurkezpenaren diapositibak saio bakoitzean adierazita daude.",
+    "fitxak": [
+      {
+        "izena": "Apunteak: motibazioa eta emozioak",
+        "kodea": "05.1",
+        "deskribapena": "Hamaika atal labur: definizioak, kasuak eta adibideak. Amaieran, Whiplash ikusteko begiradak, errepaso-galderak eta iturriak.",
+        "lotura": "fitxak/motibazioa-apunteak.html",
+        "pdf": "fitxak/pdf/motibazioa-apunteak.pdf",
+        "ikonoa": "garuna"
+      },
+      {
+        "izena": "Lana: Whiplash",
+        "kodea": "05.2",
+        "deskribapena": "Begirada-orria, bost galdera binaka eta ebaluazio-irizpideak (10 puntu).",
+        "lotura": "fitxak/whiplash-lana.html",
+        "pdf": "fitxak/pdf/whiplash-lana.pdf",
+        "ikonoa": "begia"
+      }
+    ]
+  },
+  "errepasoa": {
+    "etiketa": "Errepasoa",
+    "izenburua": "Errepaso interaktiboa",
+    "sarrera": "Hau ez da memoria-froga: pentsatzeko da. Egin nahi adina aldiz; berreskuratzea bera da ikasteko modurik onenetako bat.",
+    "autotesta": {
+      "izenburua": "Ulertu duzu? — autotesta",
+      "argibidea": "Galdera kontzeptualak dira. Aukeratu erantzun bat eta ikusiko duzu azalpena.",
+      "galderak": [
+        {
+          "galdera": "Zer da gainjustifikazio-efektua?",
+          "aukerak": [
+            "Sari batek edozein jokabide indartzen duela",
+            "Gustuko jarduera bati saria agintzean, gero, saririk gabe, gutxiago egitea",
+            "Motibazio estrintsekoa beti kaltegarria dela",
+            "Saria ezustean jasotzean interesa galtzea"
+          ],
+          "zuzena": 1,
+          "azalpena": "Lepper eta besteak (1973): saria aldez aurretik agindu zitzaien haurrek, gero, saririk gabe, lehen baino erdia inguru marraztu zuten. Ezustean saria jaso zutenek ez zuten interesik galdu."
+        },
+        {
+          "galdera": "Zer aurkitu zuten Tay eta Dienerrek (2011), 123 herrialdetako datuekin?",
+          "aukerak": [
+            "Maslowen ordena unibertsala dela",
+            "Behar bakoitza asetzeak ongizatea hobetzen duela, besteak asetu ala ez",
+            "Behar fisiologikoak ez direla garrantzitsuak",
+            "Autoerrealizazioa ez dela existitzen"
+          ],
+          "zuzena": 1,
+          "azalpena": "Beharrak garrantzitsuak dira, baina ez dira ordena zorrotzean asetzen. Maslow intuizio interesgarria da, ez lege bat."
+        },
+        {
+          "galdera": "Autodeterminazioaren teoriaren arabera, zein dira hiru oinarrizko behar psikologikoak?",
+          "aukerak": [
+            "Segurtasuna, estimua eta autoerrealizazioa",
+            "Autonomia, konpetentzia eta lotura",
+            "Arrakasta, boterea eta afiliazioa",
+            "Saria, zigorra eta indargarria"
+          ],
+          "zuzena": 1,
+          "azalpena": "Deci eta Ryan: hiru beharrak asetzen direnean, motibazioa iraunkorragoa da, eta kanpo-motibazioa barneratu egin daiteke."
+        },
+        {
+          "galdera": "Zer da autoeraginkortasuna?",
+          "aukerak": [
+            "Norberari buruzko iritzi orokor ona",
+            "Ataza jakin bat egiteko gai naizela sinestea",
+            "Besteek gai garela esatea",
+            "Emozioak kontrolatzeko gaitasuna"
+          ],
+          "zuzena": 1,
+          "azalpena": "Bandura (1977): ataza zehatz bati buruzko sinesmena da, ez autoestimua. Iturririk indartsuena norberaren lorpenak dira."
+        },
+        {
+          "galdera": "Lazarusen arabera, zerk sortzen du emozioa?",
+          "aukerak": [
+            "Gertaerak berak, zuzenean",
+            "Gorputz-aldaketak, beti lehenago",
+            "Gertaeraren balorazio kognitiboak",
+            "Ikaskuntza sozialak bakarrik"
+          ],
+          "zuzena": 2,
+          "azalpena": "Egoera bera mehatxua edo erronka izan daiteke, nola baloratzen dugun: horregatik sortzen ditu emozio desberdinak."
+        },
+        {
+          "galdera": "Grossen ikerketan (1998), zer gertatu zen adierazpena zapaltzean?",
+          "aukerak": [
+            "Emozioa desagertu zen",
+            "Barneko sentipena ez zen jaitsi, eta aktibazio fisiologikoa igo zen",
+            "Berrebaluazioa baino eraginkorragoa izan zen",
+            "Ez zen ezer aldatu"
+          ],
+          "zuzena": 1,
+          "azalpena": "Erregulatzea ez da ezabatzea. Berrebaluazioak emozioa bera arintzen du; zapalketak kanpoko adierazpena bakarrik ezkutatzen du."
+        },
+        {
+          "galdera": "Yerkes-Dodsonen ereduari buruz, zer da zuzena?",
+          "aukerak": [
+            "Lege unibertsal frogatua da",
+            "Errendimendua aktibazioarekin hazten da puntu bateraino, eta gero jaitsi egiten da",
+            "Zenbat eta urduritasun gehiago, orduan eta errendimendu hobea",
+            "Gizakiekin bakarrik ikertu zen"
+          ],
+          "zuzena": 1,
+          "azalpena": "Eredu baliagarria da, baina jatorrizko ikerketa (1908) saguekin eta talde txikiekin egin zen. Eredu gisa erabili, ez lege gisa."
+        }
+      ]
+    }
+  },
+  "atlasLotura": {
+    "etiketa": "Lotura",
+    "izenburua": "Lenteen Atlasa",
+    "testua": "Gai honek hainbat ikuspegi jartzen ditu elkarrizketan: humanismoa (Maslow), ikuspegi kognitiboa (Lazarus, Bandura), konduktismoa (indargarriak eta gainjustifikazioa) eta ikuspegi biologiko-ebolutiboa (Darwin, Ekman). Ezagutu eskola guztiak eta haien arteko harremanak.",
+    "lotura": "lenteen-atlasa.html",
+    "botoia": "Ireki Lenteen Atlasa"
+  }
+}

@@ -87,17 +87,19 @@
         {
           "id": "motibazioa",
           "izenburua": "Motibazioa eta emozioak",
-          "deskribapena": "Maslowen piramidea kritikoki, eta emozioaren funtzio adaptatiboa.",
-          "egoera": "laster",
-          "ikonoa": "bihotza"
+          "deskribapena": "Zerk mugitzen gaitu, eta zerk astintzen? Maslow kritikoki, autodeterminazioa eta Lazarus.",
+          "egoera": "prest",
+          "ikonoa": "bihotza",
+          "lotura": "motibazioa.html"
         },
         {
           "id": "presioa",
           "izenburua": "Presioa eta errendimendua",
           "deskribapena": "Kasua: Whiplash — presioak hobetzen ala hausten gaitu?",
-          "egoera": "laster",
+          "egoera": "prest",
           "ikonoa": "lente",
-          "mota": "kasua"
+          "mota": "kasua",
+          "lotura": "fitxak/whiplash-lana.html"
         },
         {
           "id": "maitasuna",
